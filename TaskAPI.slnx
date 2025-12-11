@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Elementos de la solución/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="TaskAdo/TaskDATA.csproj" />
+  <Project Path="TaskAPI.Tests/TaskAPI.Tests.csproj" />
+  <Project Path="TaskAPI/TaskAPI.csproj" />
+  <Project Path="TaskEntidades/TaskEntidades.csproj" />
+  <Project Path="TaskInterface/TaskInterface.csproj" />
+  <Project Path="TaskNegocio/TaskNegocio.csproj" />
+</Solution>
